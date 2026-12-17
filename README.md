@@ -12,7 +12,7 @@ Aplicación de escritorio desarrollada en **Python** y **Tkinter** para generar 
 
 ## Instrucciones de uso
 
-1. Haz doble clic sobre **`generador.de.oficios.tesch.actualizacion.5.1.exe`** para iniciar la interfaz gráfica.
+1. Haz doble clic sobre **`generador.de.oficios.tesch.actualizacion.5.1.exe`** para iniciar la interfaz gráfica del archivo.
    - Si Windows SmartScreen o tu antivirus muestra una advertencia por ser un ejecutable recién compilado, revisa que provenga del release oficial y haz clic en **Más información > Ejecutar de todas formas** (o agrega una excepción en tu carpeta de trabajo si es necesario).
 2. Selecciona el tipo de oficio o formato administrativo que deseas generar y completa los campos solicitados en pantalla.
 3. Genera o exporta el documento resultante y verifica los datos antes de enviarlo o imprimirlo.
