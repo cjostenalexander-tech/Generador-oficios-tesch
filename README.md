@@ -23,4 +23,5 @@ Si deseas revisar o ejecutar el script directamente en lugar del `.exe`:
 
 1. Asegúrate de tener **Python 3** instalado y descarga o clona el repositorio.
 2. Instala las dependencias necesarias (como `python-docx` si el proyecto las utiliza) y ejecuta el script principal (`generador de oficios tesch actualizacion 5.1.py`) desde terminal o tu entorno de desarrollo.
-3. el programa crea una base de datos limpia para que el programa funcione
+3. Al iniciar por primera vez, el programa crea automáticamente una base de datos limpia (`usuarios_oficios.db`) para funcionar; si vienes de una instalación anterior, copia ahí tu base de datos y tu CSV de historial antes de abrirlo.
+
