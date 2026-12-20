@@ -5,6 +5,7 @@ import subprocess
 import sqlite3
 import csv
 from datetime import datetime
+from pathlib import Path
 from email import encoders
 from email.mime.base import MIMEBase
 from email.mime.multipart import MIMEMultipart
@@ -23,14 +24,19 @@ except ImportError:
     Font = None
 from openai import OpenAI
 from docxtpl import DocxTemplate
+from dotenv import load_dotenv
+
+load_dotenv()
+
+BASE_DIR = Path(sys.executable).parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parent
+load_dotenv(BASE_DIR / ".env")
 
 try:
     import win32com.client as win32
 except ImportError:
     win32 = None
-
 # ====================== CONFIGURACIÓN DEL CLIENTE IA ======================
-groq_api_key = ("REMOVED_GROQ_KEY")
+groq_api_key = os.getenv("GROQ_API_KEY")
 client = OpenAI(
     api_key=groq_api_key,
     base_url="https://api.groq.com/openai/v1"
@@ -63,7 +69,7 @@ CORREOS_JEFATURAS = {
 }
 
 DB_PATH = "usuarios_oficios.db"
-ADMIN_RESET_PIN = "TESCH2026"
+ADMIN_RESET_PIN = os.getenv("TESCH2024")
 
 
 # ====================== BASE DE DATOS Y UTILIDADES ======================
