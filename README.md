@@ -1,25 +1,30 @@
 # Generador de oficios TESCH v5.1
 
-Aplicación de escritorio desarrollada en **Python** y **Tkinter** para generar formatos y oficios administrativos del Tecnológico de Estudios Superiores de Chicoloapan (TESCH), incluyendo formatos como *Disponibilidad de Horario*.
+Aplicación de escritorio en Python y Tkinter para generar formatos y oficios administrativos del **Tecnológico de Estudios Superiores de Chicoloapan (TESCH)**, incluyendo hojas de disponibilidad de horario, bitácoras en Excel y asistencia con IA.
 
-## Descarga e instalación del ejecutable (`.exe`)
+- **Sitio / Documentación (GitHub Pages):** https://cjostenalexander-tech.github.io/Generador-oficios-tesch/
+- **Repositorio:** https://github.com/cjostenalexander-tech/Generador-oficios-tesch
 
-1. Entra a la sección de **Releases** del repositorio y abre la versión **v5.1**:
-   `https://github.com/jostenalexander-tech/Generador-oficios-tesch/releases/tag/5.1`
-2. En el apartado **Assets**, descarga el archivo **`generador.de.oficios.tesch.actualizacion.5.1.exe`**.
-3. Guarda el archivo en una carpeta dedicada (por ejemplo, `GeneradorOficiosTESCH`) en tu equipo con Windows.
-   - *Nota:* Si al ejecutar el `.exe` tu programa solicita plantillas (`.docx`), íconos o recursos externos, coloca el ejecutable junto con esos archivos en la misma carpeta antes de abrirlo.
+## Características
+- Interfaz gráfica con `tkinter` e ícono institucional (`LOGO TESCH.ico`).
+- Generación de documentos a partir de plantillas Word (`Oficio machote.docx` y `Disponibilidad de horario 2026-2.docx`).
+- Recursos visuales incluidos (`logo tesch.jpg` / `LOGO TESCH.ico`).
+- Integración con API compatible con OpenAI/Groq mediante variables de entorno (`.env`).
+- Compilación portable a un solo archivo (`GeneradorOficiosTESCH.exe`) con PyInstaller / `auto-py-to-exe`.
 
-## Instrucciones de uso
+## Estructura principal del proyecto
+- `generador de oficios tesch actualizacion 5.1.py` — Código principal de la aplicación.
+- `Oficio machote.docx` — Plantilla base para oficios.
+- `Disponibilidad de horario 2026-2.docx` — Formato de disponibilidad docente.
+- `LOGO TESCH.ico` y `logo tesch.jpg` — Identidad visual del TESCH.
+- `index.html` — Página de presentación para GitHub Pages.
 
-1. Haz doble clic sobre **`generador.de.oficios.tesch.actualizacion.5.1.exe`** para iniciar la interfaz gráfica del archivo.
-   - Si Windows SmartScreen o tu antivirus muestra una advertencia por ser un ejecutable recién compilado, revisa que provenga del release oficial y haz clic en **Más información > Ejecutar de todas formas** (o agrega una excepción en tu carpeta de trabajo si es necesario).
-2. Selecciona el tipo de oficio o formato administrativo que deseas generar y completa los campos solicitados en pantalla.
-3. Genera o exporta el documento resultante y verifica los datos antes de enviarlo o imprimirlo.
+## Configuración local (`.env`)
+El archivo `.env` **no** se incluye en el repositorio ni debe empaquetarse dentro del ejecutable. Crea un `.env` local en la misma carpeta que `GeneradorOficiosTESCH.exe` (o junto al script):
 
-## Uso desde el código fuente (opcional para desarrollo)
+```env
+GROQ_API_KEY=tu_clave_aqui
 
-Si deseas revisar o ejecutar el script directamente en lugar del `.exe`:
 
 1. Asegúrate de tener **Python 3** instalado y descarga o clona el repositorio.
 2. Instala las dependencias necesarias (como `python-docx` si el proyecto las utiliza) y ejecuta el script principal (`generador de oficios tesch actualizacion 5.1.py`) desde terminal o tu entorno de desarrollo.
