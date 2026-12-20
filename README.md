@@ -30,3 +30,16 @@ GROQ_API_KEY=tu_clave_aqui
 2. Instala las dependencias necesarias (como `python-docx` si el proyecto las utiliza) y ejecuta el script principal (`generador de oficios tesch actualizacion 5.1.py`) desde terminal o tu entorno de desarrollo.
 3. Al iniciar por primera vez, el programa crea automáticamente una base de datos limpia (`usuarios_oficios.db`) para funcionar; si vienes de una instalación anterior, copia ahí tu base de datos y tu CSV de historial antes de abrirlo.
 
+## Requisitos
+
+### Solo ejecutable (`GeneradorOficiosTESCH.exe`)
+- Windows de 64 bits (no requiere instalar Python).
+- Archivo `.env` local en la misma carpeta que el `.exe` con tu clave de API (por ejemplo, `GROQ_API_KEY=...`).
+
+### Ejecutar o modificar el código fuente
+- Python 3.12+
+- Dependencias principales: `python-docx`, `openpyxl`, `python-dotenv`, `openai`, `Pillow` (y `tkinter` disponible en la instalación).
+
+### Recompilar el `.exe`
+- `pyinstaller` o `auto-py-to-exe`.
+
