@@ -179,3 +179,26 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# --- Reglas adicionales para Generador de Oficios TESCH ---
+# Secretos y claves locales
+*.env
+.env.*
+config_local.py
+secrets.json
+api_key.txt
+replacements.txt
+
+# Ejecutables y bases de datos / documentos locales
+*.exe
+*.db
+*.sqlite
+*.xlsx
+*.xls
+*.docx
+
+# Windows / Editores
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
